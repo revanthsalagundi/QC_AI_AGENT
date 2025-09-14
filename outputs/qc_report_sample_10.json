@@ -1,0 +1,782 @@
+[
+  {
+    "frame_id": "1754080399600055000",
+    "label_name": "car",
+    "id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "0",
+            "conf": 0.515407145023346,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "1",
+            "conf": 0.5478273034095764,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "0",
+            "conf": 0.5252544283866882,
+            "status": false
+          }
+        ],
+        "overall_status": true
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 1,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2014,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 2.354133983613247e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754080399700210000",
+    "label_name": "car",
+    "id": "56a9e676-df70-42ba-bb81-ad6efc8d95c8",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "0",
+            "conf": 0.8339205980300903,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "0",
+            "conf": 0.8746083974838257,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "0",
+            "conf": 0.6890799403190613,
+            "status": false
+          }
+        ],
+        "overall_status": false
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 2,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2029,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 3.20891765401022e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754080399800307000",
+    "label_name": "car",
+    "id": "37d9b389-a018-49b1-bacd-4c03e8425198",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "0",
+            "conf": 0.5293344259262085,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "1",
+            "conf": 0.5045471787452698,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "1",
+            "conf": 0.5468538999557495,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 2,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2032,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 3.5734934846520073e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754080399900397000",
+    "label_name": "car",
+    "id": "522380d5-ba97-4a9d-9452-2e6fcf7ea298",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "0",
+            "conf": 0.6084564924240112,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "0",
+            "conf": 0.5808057188987732,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "0",
+            "conf": 0.5446832776069641,
+            "status": false
+          }
+        ],
+        "overall_status": false
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 1,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2029,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 3.5654469776521093e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754080400000434000",
+    "label_name": "car",
+    "id": "0418721d-822d-414b-baf2-252baf3ecbcc",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "0",
+            "conf": 0.618992805480957,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "0",
+            "conf": 0.5629734396934509,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "0",
+            "conf": 0.5634858012199402,
+            "status": false
+          }
+        ],
+        "overall_status": false
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 1,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2031,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 3.2156151793083304e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754080400100478000",
+    "label_name": "car",
+    "id": "c11d2cc9-af45-4168-a848-58892d3e1d24",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "1",
+            "conf": 0.8209422826766968,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "1",
+            "conf": 0.6820139288902283,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "1",
+            "conf": 0.781842052936554,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 1,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2035,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 3.5412829113621733e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754080400200455000",
+    "label_name": "car",
+    "id": "c4134f4b-b880-4ea4-bb5f-47f971eb6604",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "0",
+            "conf": 0.7963618636131287,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "0",
+            "conf": 0.7197144031524658,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "0",
+            "conf": 0.6062121391296387,
+            "status": false
+          }
+        ],
+        "overall_status": false
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 1,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2024,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 2.3338372406509613e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754080400300376000",
+    "label_name": "car",
+    "id": "b4e5bebb-e673-4ac8-80ca-490a9db62c58",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "1",
+            "conf": 0.7368070483207703,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "1",
+            "conf": 0.8254825472831726,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "1",
+            "conf": 0.7768105268478394,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 1,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2019,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 3.5491159055825207e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754080400400325000",
+    "label_name": "car",
+    "id": "ed061f73-b866-47fa-92fb-edb1fce39872",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "1",
+            "conf": 0.5391541123390198,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "0",
+            "conf": 0.5962750315666199,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "0",
+            "conf": 0.5311808586120605,
+            "status": false
+          }
+        ],
+        "overall_status": true
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 1,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2036,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 3.5519934077648783e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754080400500217000",
+    "label_name": "car",
+    "id": "4d8ec96f-9d92-41a5-aa42-ca80c78b30d5",
+    "track_id": "3230e622-d144-4343-ad0b-6df8629b0c2a",
+    "qc": {
+      "brake_light": {
+        "expected": "on",
+        "cameras": [
+          {
+            "camera": "camera_rear",
+            "predicted": "0",
+            "conf": 0.6420623660087585,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_left",
+            "predicted": "0",
+            "conf": 0.8725118637084961,
+            "status": false
+          },
+          {
+            "camera": "camera_rear_right",
+            "predicted": "0",
+            "conf": 0.7278624773025513,
+            "status": false
+          }
+        ],
+        "overall_status": false
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 1,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 2020,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 3.532447356647414e-06,
+        "status": false
+      }
+    }
+  }
+]

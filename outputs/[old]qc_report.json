@@ -1,0 +1,58 @@
+[
+  {
+    "frame_id": "1751870179400202000",
+    "id": "c1991904-866b-4dbe-a832-0deac1ba1529",
+    "qc": {
+      "brake_light": {
+        "status": false,
+        "reason": "unknown"
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 3,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 0,
+        "status": false
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 1.7689264846971605e-29,
+        "status": false
+      }
+    }
+  }
+]

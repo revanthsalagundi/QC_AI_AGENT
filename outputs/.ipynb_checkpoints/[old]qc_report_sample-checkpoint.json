@@ -1,0 +1,114 @@
+[
+  {
+    "frame_id": "1754345776899806000",
+    "id": "fb47cd3a-a7e2-4797-94cd-febb78eaebae",
+    "qc": {
+      "brake_light": {
+        "status": false,
+        "reason": "unknown"
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 3,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 0,
+            "status": false
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 5,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 545,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 4.02356976019565e-06,
+        "status": false
+      }
+    }
+  },
+  {
+    "frame_id": "1754345776999846000",
+    "id": "e39735e4-1af7-415d-998a-23d40b4e136d",
+    "qc": {
+      "brake_light": {
+        "status": false,
+        "reason": "unknown"
+      },
+      "cam_visibility": {
+        "expected": "1",
+        "cameras": [
+          {
+            "camera": "camera_front",
+            "detections": 4,
+            "status": true
+          },
+          {
+            "camera": "camera_front_left",
+            "detections": 1,
+            "status": true
+          },
+          {
+            "camera": "camera_front_right",
+            "detections": 2,
+            "status": true
+          },
+          {
+            "camera": "camera_rear",
+            "detections": 4,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_left",
+            "detections": 3,
+            "status": true
+          },
+          {
+            "camera": "camera_rear_right",
+            "detections": 3,
+            "status": true
+          }
+        ],
+        "overall_status": true
+      },
+      "lidar_visibility": {
+        "expected": "1",
+        "density": 632,
+        "status": true
+      },
+      "extrapolation": {
+        "expected": "false",
+        "iou": 3.7369319066495803e-06,
+        "status": false
+      }
+    }
+  }
+]
