@@ -1,5 +1,5 @@
 #!/bin/bash
-REPO_URL="https://${GITHUB_TOKEN}@github.com/revanthsalagundi/QC_AI_AGENT.git.git"
+REPO_URL="https://${GITHUB_TOKEN}@github.com/revanthsalagundi/QC_AI_AGENT.git"
 BRANCH="main"  # Use 'master' if that's your default branch
 git config --global user.name "revanthsalagundi"
 git config --global user.email "revanth.s@telusinternational.com"
